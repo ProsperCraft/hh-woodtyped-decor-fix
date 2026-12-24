@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "hhwoodtypeddecorfix",
+  "name": "Hearth & Hold Wood-Typed Decor Fix",
+  "authors": ["ProsperCraft"],
+  "version": "1.0.0",
+  "side": "server",
+  "requiredOnClient": false,
+  "description": "Server-only. Fills in the missing type and wood of scroll racks, bookshelves and antler mounts that were placed without them (as Hearth & Hold 0.11.2 villages do), so they stop rendering as missing textures and drop correctly.",
+  "dependencies": { "game": "1.22.0" }
+}
