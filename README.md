@@ -82,3 +82,5 @@ Tested against Vintage Story 1.22.8 and Hearth & Hold 0.11.2. Built for the Pros
 ## License
 
 MIT
+
+**For the Vintage Story developers** — Anego Studios and the original game authors may [reuse any of our own code in the game](UPSTREAM-PERMISSION.md), including in commercial releases.
